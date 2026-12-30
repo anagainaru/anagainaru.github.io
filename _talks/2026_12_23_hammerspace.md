@@ -7,7 +7,7 @@ toc: false
 classes: wide
 collection: talks
 type: "Podcast interview"
-venue: "Podcast episode for "Data Unchained"@Hammerspace"
+venue: "Podcast episode for Data Unchained@Hammerspace"
 date: 2026-12-23
 location: "Chicago, Illinois"
 tags:
@@ -31,4 +31,13 @@ reliability, detect model drift and advance scientific discovery.
 
 <br/>
 YouTube video of my talk:<br/>
-<a href=""><img src="../assets/images/hammerspace-youtube.png" alt="Multicore 2026" width="400"/></a>
+<a href="https://www.youtube.com/watch?v=emUwPaxVcEA"><img src="../assets/images/hammerspace-youtube.png" alt="Multicore 2026" width="400"/></a>
+
+
+*Other places to listen to the interview:*
+- Apple Podcasts: [https://apple.co/3yTKqxe](https://apple.co/3yTKqxe)
+- Spotify: [https://spoti.fi/3s9IVHs](https://spoti.fi/3s9IVHs)
+- Amazon Music: [https://amzn.to/3VAyIkZ](https://amzn.to/3VAyIkZ)
+
+More on the Data Unchained Podcast can be found here: [https://hammerspace.com/data-unchained-podcast/](https://hammerspace.com/data-unchained-podcast/)
+
