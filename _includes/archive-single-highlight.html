@@ -1,0 +1,19 @@
+<div class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+  <h4 class="archive__item-title" itemprop="headline">{{ post.title }}</h4>
+
+  <p class="page__meta">
+    {% if post.keywords %}<small><i>{{ post.keywords }}</i></small> <br/>{% endif %}
+    {{ post.authors }} <br/>
+    [{{ post.venue }}]
+    {% if post.link %} <br/>Link: <a href="{{ post.link }}">{{ post.link_label | default: "Paper" }}</a>{% endif %}
+    {% if post.doi %} <br/>DOI: <a href="https://doi.org/{{ post.doi }}">{{ post.doi }}</a>{% endif %}
+  </p>
+
+  {% if post.image %}
+    <img src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}" width="{{ post.image_width | default: 400 }}" align="right" style="display: block; margin: 5px auto; max-width: 100%; height: auto;"/>
+  {% endif %}
+
+  <div class="archive__item-excerpt" itemprop="description">
+    {{ post.content }}
+  </div>
+</div>
